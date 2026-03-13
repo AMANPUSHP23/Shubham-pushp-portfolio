@@ -134,7 +134,7 @@ export default function Hero() {
 
             <div className="absolute inset-12 overflow-hidden rounded-full border-2 border-primary/50 bg-surface/80 shadow-[0_0_40px_rgba(0,212,255,0.2)] backdrop-blur-xl">
               <img
-                src={`${import.meta.env.BASE_URL}images/shubham_pushp.jpeg`}
+                src={`${import.meta.env.BASE_URL}images/shubham__pushp.jpeg`}
                 alt="Shubham Pushp"
                 className="h-full w-full object-cover object-top transition-all duration-700"
               />
