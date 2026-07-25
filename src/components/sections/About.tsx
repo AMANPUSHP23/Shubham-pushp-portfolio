@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import SectionHeading from "@/components/SectionHeading";
-import { Microscope, Atom, TestTube2, BrainCircuit } from "lucide-react";
+import { Microscope, Atom, TestTube2, Laptop } from "lucide-react";
 
 export default function About() {
   const highlights = [
@@ -20,9 +20,9 @@ export default function About() {
       desc: "Worked with TGA, bomb calorimeter, UV-Vis, AAS, flame photometer, BOD incubator, COD digester, GC, and related instruments.",
     },
     {
-      icon: BrainCircuit,
-      title: "Work Ethic",
-      desc: "Confident, dedicated, optimistic, punctual, hardworking, and a good learner and listener.",
+      icon: Laptop,
+      title: "Technical Skills",
+      desc: "Proficient in Advanced Diploma in Computer Application (ADCA) with expert typing skills. Confident, dedicated, and a good learner.",
     },
   ];
 
@@ -40,25 +40,25 @@ export default function About() {
             className="space-y-6 lg:col-span-7"
           >
             <p className="text-lg leading-relaxed text-gray-300">
-              I am an M.Sc. Chemistry graduate from Vinoba Bhave University,
-              Hazaribagh, with practical laboratory experience in environmental
+              I am an M.Sc. Chemistry graduate from Vinoba Bhave University with
+              3 years of practical laboratory experience in environmental
               analysis and coal testing. My work has involved handling routine
               and technical testing responsibilities in professional laboratory
-              environments.
+              environments at CSIR-CIMFR and IEM, Ranchi.
             </p>
             <p className="text-lg leading-relaxed text-gray-300">
-              At the Institute for Environmental Management, Ranchi, I worked on
-              the analysis of surface water, groundwater, drinking water,
-              wastewater, ambient air, soil, and sediment across a wide range of
-              analytical parameters. My work also included residue and
-              contaminant analysis for metals and environmental pollutants.
+              At the Institute for Environmental Management (IEM), Ranchi, I
+              gained experience in preparing and interpreting baseline
+              environmental quality reports for water, soil, and air. I
+              performed chemical analysis of various water types and conducted
+              environmental monitoring for regulatory compliance with JSPCB.
             </p>
             <p className="text-lg leading-relaxed text-gray-300">
-              At CSIR-CIMFR, Ranchi, I contributed to coal sampling,
-              sub-sampling, sample preparation, proximate analysis, total
-              sulphur, phosphorus, gross calorific value determination, and
-              moisture analysis using specialized laboratory instruments and
-              field-side procedures.
+              At CSIR-CIMFR, Ranchi, I performed proximate and ultimate analysis
+              of coal, including GCV determination using Bomb Calorimeter and
+              TGA. I was involved in field coal sampling at major mining sites
+              (NTPC Dulanga, Kaniha) and supported quality control activities,
+              gaining hands-on experience in coal characterization.
             </p>
           </motion.div>
 

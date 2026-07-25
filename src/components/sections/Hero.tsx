@@ -85,8 +85,9 @@ export default function Hero() {
 
             <p className="mb-8 max-w-2xl text-base leading-relaxed text-gray-400 sm:mb-10 sm:text-lg md:text-xl">
               Seeking a platform where I can face challenges and utilize my
-              innovation, skills, and knowledge to achieve organizational goals
-              in a challenging laboratory environment.
+              competence of innovation, skills and knowledge to achieve goals of
+              the organization by virtue of working in corporate firm offering
+              challenging environment for this intention.
             </p>
 
             <div className="mb-8 flex w-full flex-col items-stretch gap-3 sm:mb-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">

@@ -42,14 +42,16 @@ const projects = [
     tags: ["Surface Water", "Ground Water", "Drinking Water", "Wastewater"],
     color: "from-primary/20 to-transparent",
     featured: true,
-    focus: "Routine and technical laboratory analysis of water and wastewater samples.",
+    focus: "Baseline environmental quality reporting and chemical analysis of water, soil, and air.",
     methodology: [
-      "Analyzed sulphate, phosphorus, nitrogen, phenol, sodium, potassium, calcium, magnesium, and fluoride.",
-      "Handled COD, BOD, dissolved oxygen, chlorine demand, residual chlorine, hardness, acidity, alkalinity, TDS, TSS, turbidity, conductivity, pH, oil and grease, iron, zinc, boron, and ammonia.",
-      "Supported quality-oriented reporting within environmental laboratory operations.",
+      "Prepared and interpreted baseline environmental quality reports for various environmental matrices.",
+      "Performed chemical analysis of drinking, surface, ground, and wastewater for parameters like BOD, COD, DO, TKN, nutrients, heavy metals, and more, following APHA, BIS, and ISO standards.",
+      "Conducted ambient air quality monitoring for SO₂, NOx, PM2.5, PM10, Ozone, and other pollutants.",
+      "Carried out physio-chemical analysis of soil and sediment, including texture, nutrients, and trace metals.",
+      "Prepared statutory environmental monitoring reports for the Jharkhand State Pollution Control Board (JSPCB).",
     ],
     outcome:
-      "Built practical expertise in multi-parameter water quality testing and environmental laboratory workflows.",
+      "Developed expertise in environmental data analysis, interpretation, regulatory compliance, and technical report writing.",
   },
   {
     title: "Coal Sampling & Proximate Analysis",
@@ -59,14 +61,15 @@ const projects = [
     tags: ["Coal Sampling", "TGA", "Bomb Calorimeter", "GCV"],
     color: "from-accent/20 to-transparent",
     featured: false,
-    focus: "Coal handling, preparation, and analytical support at CSIR-CIMFR Ranchi.",
+    focus: "Coal characterization, laboratory testing, and field sampling at CSIR-CIMFR Ranchi.",
     methodology: [
-      "Performed moisture, volatile matter, total sulphur, phosphorus, and gross calorific value determination.",
-      "Worked with thermogravimetric analyzer and bomb calorimeter in coal testing workflows.",
-      "Handled coal moisture work at the siding and contributed to liaisoning-related operational activities.",
+      "Performed proximate analysis of coal (Moisture, Volatile Matter, Ash, Fixed Carbon).",
+      "Determined Gross Calorific Value (GCV) using a Bomb Calorimeter and Thermogravimetric Analyzer (TGA).",
+      "Participated in field coal sampling operations at major mining sites like NTPC Dulanga (Odisha), NTPC Kaniha (Odisha), and Piparwar & Amarapali (Jharkhand).",
+      "Conducted coal sampling, sub-sampling, and laboratory sample preparation according to standard procedures.",
     ],
     outcome:
-      "Developed strong familiarity with coal analysis procedures, field coordination, and sample integrity requirements.",
+      "Gained practical experience in coal characterization, fuel quality assessment, and operation of sophisticated analytical instruments.",
   },
   {
     title: "Air, Soil, Sediment & Contaminant Testing",

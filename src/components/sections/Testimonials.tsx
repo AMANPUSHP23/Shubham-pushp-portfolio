@@ -14,13 +14,13 @@ const testimonials = [
   {
     name: "Deepak Kumar Rajak",
     role: "Chemist, Jindal Steel & Power Limited, Raipur, Chhattisgarh",
-    quote: "Email: rajakdeepak918@gmail.com | Contact: 707712200",
+    quote: "Email: rajakdeepak918@gmail.com | Contact: 7077122090",
     accent: "accent",
     icon: FlaskConical,
   },
   {
     name: "Satish Kumar Jha",
-    role: "Assistant Officer, Quality Department, Grasim Industries Ltd. Chemical Division (Aditya Birla)",
+    role: "Assistant Officer, Quality Dept, Grasim Industries Ltd. (Aditya Birla)",
     quote: "Email: satishjha205@gmail.com | Contact: 6370374108",
     accent: "blue",
     icon: BookOpen,

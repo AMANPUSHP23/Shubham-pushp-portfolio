@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import SectionHeading from "@/components/SectionHeading";
-import { Trophy, Award, Target, Star } from "lucide-react";
+import { Trophy, Award, Target, Star, CheckCircle, FileText } from "lucide-react";
 
 export default function Achievements() {
   const achievements = [
@@ -28,6 +28,18 @@ export default function Achievements() {
       desc: "Secured 83% with First Division from S.S. High School, Chatra in 2011.",
       year: "2011",
     },
+    {
+      icon: CheckCircle,
+      title: "NABL Training",
+      desc: "Completed NABL training on Measurement Uncertainty in Conformity Assessment (ISO/IEC/17025).",
+      year: "Cert",
+    },
+    {
+      icon: FileText,
+      title: "Proficiency Testing",
+      desc: "Experienced in proficiency testing for water/wastewater analysis and NABL accreditation audits (ISO/IEC/17025).",
+      year: "Exp",
+    },
   ];
 
   return (
@@ -35,7 +47,7 @@ export default function Achievements() {
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading title="Highlights" subtitle="Academic & professional milestones" className="text-center md:text-left" />
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {achievements.map((item, idx) => {
             const Icon = item.icon;
             return (
